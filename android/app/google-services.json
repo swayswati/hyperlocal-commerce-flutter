@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1093009492725",
+    "project_id": "hyperlocal-app-2d367",
+    "storage_bucket": "hyperlocal-app-2d367.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1093009492725:android:c548aa59bafc63078813bc",
+        "android_client_info": {
+          "package_name": "com.example.hyperlocal_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1093009492725-16t39m1bp1bdccnib5hu8e7qnpqfr048.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hyperlocal_app",
+            "certificate_hash": "1fab0f30d7ea7a83883fce307b2b688d9ade0eb8"
+          }
+        },
+        {
+          "client_id": "1093009492725-d653it5knf2cu2hrt1irlncsahqffnlv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnTzCSk8ORSYHdtwtSEq6464RdrGD9BWc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1093009492725-d653it5knf2cu2hrt1irlncsahqffnlv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1093009492725-rvcpjberv7b6ungsh7uqvopa6ko842bj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.hyperlocalApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
